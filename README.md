@@ -1,0 +1,51 @@
+[English](README.md) | [简体中文](README.zh-CN.md)
+
+# Haonan Li
+
+Statistics and data science undergraduate working across statistical modeling, reproducible analysis, and decision-support systems.
+
+- **Capital University of Economics and Business:** B.S. in Statistics, **ranked second in the major**
+- **University of Arizona:** B.S. in Data Science, **ranked first in the major**
+
+[Portfolio](https://haonan-li-source.github.io/lihaonan.github.io/) · [Email](mailto:haonanli27@163.com)
+
+## Featured Research & Innovation
+
+### [DNA Methylation Bayesian Structure Learning](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
+
+Bayesian-network structure learning across 121 ENCODE datasets, with exhaustive three-node DAG scoring, adjacent-window compatibility analysis, and methylation-state transition modeling. I am the main researcher under the supervision of Prof. Pearson Antony.
+
+### [Chronic Care Pathway Risk Modeling](https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling)
+
+Converted longitudinal healthcare records into disease-specific pathways, patient segments, and a calibrated acute-event risk model. I served as project lead and chief data analyst in the competition team; the work received the 2026 ASA DataFest Best Insight Award and a Beijing Division Second Prize in the National College Student Statistical Modeling Competition.
+
+### [Personal Credit Default Risk Modeling](https://github.com/haonan-li-source/personal-credit-default-risk-modeling)
+
+Compared five classifiers on approximately 150,000 borrower records under substantial class imbalance. I completed the study as independent researcher and sole author; the paper was published in *ITM Web of Conferences*.
+
+### [Small-Sample A/B Testing System](https://github.com/haonan-li-source/small-sample-ab-testing-system)
+
+A dual-stream framework that separates adaptive traffic allocation from randomized validation in small-sample and cold-start experiments. I led the project and am the first-named inventor on the published Chinese patent application, alongside five co-inventors.
+
+### [Xiangchan AI Operations Platform](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
+
+A Node.js and JavaScript platform that turns structured agricultural-product information into reviewable operating plans, with source records, confidence indicators, human confirmation, and offline fallback. I was project lead and full-stack developer in a five-person team.
+
+### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
+
+An interactive prototype for route replay, geofencing, event logging, tiered risk prompts, and response planning across simulated asset-security scenarios. I led the product-technology direction and maintained the system prototype; overall project coordination was handled by the team lead.
+
+## Selected Applied/Course Projects
+
+- **[U.S. Inflation and Macroeconomic Factors](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — a reproducible FRED time-series workflow using AR models, Newey-West inference, diagnostics, and robustness analysis.
+- **[Nonparametric Sleep and Lifestyle Analysis](https://github.com/haonan-li-source/nonparametric-sleep-health)** — a two-author project using rank-based tests, post-hoc comparisons, effect estimates, kernel density estimation, and nonparametric smoothing.
+- **[Financial News Sentiment and the S&P 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — a team capstone comparing multiple sentiment methods under time-aware prediction and backtest evaluation; I led threshold, regime, and robustness analysis and contributed to the shared modeling, interpretation, and final integration.
+
+## Experience Highlights
+
+- **[Chinese Institute for Brain Research](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — multimodal single-neuron analysis spanning functional imaging, 3D microscopy, gene-expression measurements, annotation quality control, and exploratory clustering.
+- **[Huaneng Investment Management](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — energy investment research, survey analysis, source-traceable retrieval, and A-share IPO analytics.
+- **[TRS Information Technology](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/trs/)** — SQL data integration, business-metric design, reconciliation, and FineBI dashboard development.
+- **[Dadong District Statistics Bureau](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/dadong/)** — enterprise and investment-data validation, growth calculations, monitoring ledgers, and forecast support.
+
+**Selected tools:** Python, R, SQL, JavaScript, Node.js, NumPy, pandas, scikit-learn, LightGBM, SQLite, Haystack, Napari, Fiji, SPSS, FineBI, and Excel.
