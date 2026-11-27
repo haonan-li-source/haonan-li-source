@@ -29,7 +29,7 @@
 
 ### [乡产 AI 操盘手](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
-使用 Node.js 和 JavaScript 将农产品结构化资料转化为可复核的运营方案，并加入来源记录、字段置信度、人工确认和离线兜底。我在五人团队中担任项目负责人和全栈开发者。
+使用 Node.js 和 JavaScript 将农产品结构化资料转化为可复核的运营方案，并加入来源记录、字段置信度、人工确认和离线兜底。我在五人团队中担任项目负责人和全栈开发者。项目获得“青创北京”2026 年“挑战杯”首都大学生创业计划竞赛“青智未来”专项赛一等奖。
 
 ### [SafeTrace 资产安全平台](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 

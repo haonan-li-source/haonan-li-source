@@ -29,7 +29,7 @@ A dual-stream framework that separates adaptive traffic allocation from randomiz
 
 ### [Xiangchan AI Operations Platform](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
-A Node.js and JavaScript platform that turns structured agricultural-product information into reviewable operating plans, with source records, confidence indicators, human confirmation, and offline fallback. I was project lead and full-stack developer in a five-person team.
+A Node.js and JavaScript platform that turns structured agricultural-product information into reviewable operating plans, with source records, confidence indicators, human confirmation, and offline fallback. I was project lead and full-stack developer in a five-person team. The project received First Prize in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Capital University Student Entrepreneurship Plan Competition.
 
 ### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
