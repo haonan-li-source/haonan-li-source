@@ -40,6 +40,7 @@
 - **[美国通胀与宏观因素分析](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — 使用 AR 模型、Newey-West 推断、诊断和稳健性分析构建可复现的 FRED 时间序列流程。
 - **[睡眠与生活方式的非参数分析](https://github.com/haonan-li-source/nonparametric-sleep-health)** — 两人合作项目，采用秩检验、事后比较、效应估计、核密度估计和非参数平滑。
 - **[金融新闻情绪与标普 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — 团队顶点项目，在时间切分下比较多种情绪方法和回测结果；我主要负责阈值、市场状态和稳健性分析，并参与团队建模、结果解释和最终整合。
+- **[图森 Yelp 评论情绪分析](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — 两人合作课程项目，使用 VADER、TextBlob、评论时间模式和用户分群。
 
 ## 实习与应用经历
 
