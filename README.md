@@ -9,7 +9,7 @@ Statistics undergraduate at Capital University of Economics and Business and Dat
 
 [Portfolio](https://haonan-li-source.github.io/lihaonan.github.io/) · [Email](mailto:haonanli27@163.com)
 
-**Portfolio at a glance:** 10 selected projects · 4 internships · 1 published paper · 1 patent application
+**Portfolio at a glance:** 10 selected projects · 4 internships · 1 published paper · 1 published patent application
 
 **Work represented here:** statistical foundations and experimentation; machine learning and data pipelines; computational biology, health, and neuroscience data; financial and business analytics; and applied decision-support systems.
 
