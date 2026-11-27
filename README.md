@@ -9,6 +9,8 @@ Statistics undergraduate at Capital University of Economics and Business and Dat
 
 [Portfolio](https://haonan-li-source.github.io/lihaonan.github.io/) · [Email](mailto:haonanli27@163.com)
 
+**Portfolio at a glance:** 10 selected projects · 4 internships · 1 published paper · 1 published patent application
+
 **Work represented here:** statistical foundations and experimentation; machine learning and data pipelines; computational biology, health, and neuroscience data; financial and business analytics; and applied decision-support systems.
 
 ## Featured Research & Innovation
@@ -46,9 +48,13 @@ An interactive prototype for route replay, geofencing, event logging, tiered ris
 
 ## Experience Highlights
 
-- **[Chinese Institute for Brain Research](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — multimodal single-neuron analysis spanning functional imaging, 3D microscopy, gene-expression measurements, annotation quality control, and exploratory clustering.
-- **[Huaneng Investment Management](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — energy investment research, survey analysis, source-traceable retrieval, and A-share IPO analytics.
-- **[TRS Information Technology](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/trs/)** — SQL data integration, business-metric design, reconciliation, and FineBI dashboard development.
-- **[Dadong District Statistics Bureau](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/dadong/)** — enterprise and investment-data validation, growth calculations, monitoring ledgers, and forecast support.
+- **[Research Internship — Chinese Institute for Brain Research](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — multimodal single-neuron analysis spanning functional imaging, 3D microscopy, gene-expression measurements, annotation quality control, and exploratory clustering.
+- **[Investment Research and Data Analysis Internship — Huaneng Investment Management](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — energy investment research, survey analysis, source-traceable retrieval, and A-share IPO analytics.
+- **[Data Analysis Internship — TRS Information Technology](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/trs/)** — SQL data integration, business-metric design, reconciliation, and FineBI dashboard development.
+- **[Statistical Analysis Internship — Dadong District Statistics Bureau](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/dadong/)** — enterprise and investment-data validation, growth calculations, monitoring ledgers, and forecast support.
+
+## Leadership & Athletics
+
+Executive President of the CUEB School of Statistics and Data Science Student Union; men’s basketball team captain; runner-up in the men’s 400 m at the 2024 University Sports Meet. I also placed third in the 400 m at the 2023 Freshman Sports Meet and fourth in the 1,500 m at the 2024 University Sports Meet.
 
 **Selected tools:** Python, R, SQL, JavaScript, Node.js, NumPy, pandas, scikit-learn, LightGBM, SQLite, Haystack, Napari, Fiji, SPSS, FineBI, and Excel.

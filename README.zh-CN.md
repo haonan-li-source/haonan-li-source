@@ -9,6 +9,8 @@
 
 [个人作品集](https://haonan-li-source.github.io/lihaonan.github.io/) · [邮箱](mailto:haonanli27@163.com)
 
+**作品集概览：**10 项代表项目 · 4 段实习 · 1 篇已发表论文 · 1 项已公开专利申请
+
 **本主页涵盖：**统计基础与实验设计；机器学习与数据流程；计算生物学、健康与神经科学数据；金融与商业分析；以及应用型决策支持系统。
 
 ## 核心科研与创新项目
@@ -46,9 +48,13 @@
 
 ## 实习与应用经历
 
-- **[北京脑科学与类脑研究所](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — 多模态单神经元分析，涉及功能成像、三维显微图像、基因表达测量、标注质控和探索性聚类。
-- **[华能投资管理有限公司](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — 能源投资研究、问卷分析、可追溯检索及 A 股 IPO 分析。
-- **[拓尔思信息技术有限公司](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/trs/)** — SQL 数据整合、业务指标设计、数据核对和 FineBI 看板开发。
-- **[沈阳市大东区统计局](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/dadong/)** — 企业及投资数据核验、增速计算、监测台账和预测支持。
+- **[科研实习｜北京脑科学与类脑研究所](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — 多模态单神经元分析，涉及功能成像、三维显微图像、基因表达测量、标注质控和探索性聚类。
+- **[投资研究与数据分析实习｜华能投资管理有限公司](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — 能源投资研究、问卷分析、可追溯检索及 A 股 IPO 分析。
+- **[数据分析实习｜拓尔思信息技术有限公司](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/trs/)** — SQL 数据整合、业务指标设计、数据核对和 FineBI 看板开发。
+- **[统计分析实习｜沈阳市大东区统计局](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/dadong/)** — 企业及投资数据核验、增速计算、监测台账和预测支持。
+
+## 领导力与体育
+
+担任首都经济贸易大学统计与数据科学学院学生会执行主席及男子篮球队队长；获 2024 年校运会男子 400 米亚军、2023 年新生运动会男子 400 米季军、2024 年校运会男子 1500 米第四名。
 
 **主要工具：**Python、R、SQL、JavaScript、Node.js、NumPy、pandas、scikit-learn、LightGBM、SQLite、Haystack、Napari、Fiji、SPSS、FineBI、Excel。
