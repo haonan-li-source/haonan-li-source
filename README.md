@@ -2,12 +2,14 @@
 
 # Haonan Li
 
-Statistics and data science undergraduate working across statistical modeling, reproducible analysis, and decision-support systems.
+Statistics undergraduate at Capital University of Economics and Business and Data Science undergraduate at the University of Arizona. My work spans statistical inference, machine learning, biomedical data, and decision systems, with an emphasis on reproducible analysis and clearly evaluated results.
 
 - **Capital University of Economics and Business:** B.S. in Statistics, **ranked second in the major**
 - **University of Arizona:** B.S. in Data Science, **ranked first in the major**
 
 [Portfolio](https://haonan-li-source.github.io/lihaonan.github.io/) · [Email](mailto:haonanli27@163.com)
+
+**Work represented here:** statistical foundations and experimentation; machine learning and data pipelines; computational biology, health, and neuroscience data; financial and business analytics; and applied decision-support systems.
 
 ## Featured Research & Innovation
 
