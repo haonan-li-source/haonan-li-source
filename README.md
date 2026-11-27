@@ -39,7 +39,7 @@ A Node.js and JavaScript platform that turns structured agricultural-product inf
 
 An interactive prototype for route replay, geofencing, event logging, tiered risk prompts, and response planning across simulated asset-security scenarios. I led the product-technology direction and maintained the system prototype; overall project coordination was handled by the team lead.
 
-## Selected Applied/Course Projects
+## Selected Course Projects
 
 - **[U.S. Inflation and Macroeconomic Factors](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — a reproducible FRED time-series workflow using AR models, Newey-West inference, diagnostics, and robustness analysis.
 - **[Nonparametric Sleep and Lifestyle Analysis](https://github.com/haonan-li-source/nonparametric-sleep-health)** — a two-author project using rank-based tests, post-hoc comparisons, effect estimates, kernel density estimation, and nonparametric smoothing.
@@ -55,6 +55,6 @@ An interactive prototype for route replay, geofencing, event logging, tiered ris
 
 ## Leadership & Athletics
 
-Executive President of the CUEB School of Statistics and Data Science Student Union; men’s basketball team captain; runner-up in the men’s 400 m at the 2024 University Sports Meet. I also placed third in the 400 m at the 2023 Freshman Sports Meet and fourth in the 1,500 m at the 2024 University Sports Meet.
+Executive President of the CUEB School of Statistics and Data Science Student Union; men’s basketball team captain; runner-up in the men’s 400 m at the 2024 University Sports Meet with a 56-second finish, meeting the national Level III athlete benchmark. I also placed third in the 400 m at the 2023 Freshman Sports Meet and fourth in the 1,500 m at the 2024 University Sports Meet.
 
 **Selected tools:** Python, R, SQL, JavaScript, Node.js, NumPy, pandas, scikit-learn, LightGBM, SQLite, Haystack, Napari, Fiji, SPSS, FineBI, and Excel.
