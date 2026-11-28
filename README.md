@@ -11,6 +11,8 @@ Data Science undergraduate at the University of Arizona and Statistics undergrad
 
 **Portfolio at a glance:** 10 selected projects · 4 internships · 1 published paper · 1 published patent application
 
+**Recognition:** More than 60 honors and credentials during undergraduate study, including 11 at the national or international level, 6 at the provincial or municipal level, and more than 40 at the university or college level, spanning academic competitions, research and innovation, leadership, community service, and athletics.
+
 **Work represented here:** statistical foundations and experimentation; machine learning and data pipelines; computational biology, health, and neuroscience data; financial and business analytics; and applied decision-support systems.
 
 ## Featured Research & Innovation
