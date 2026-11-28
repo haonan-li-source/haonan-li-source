@@ -19,7 +19,7 @@ Data Science undergraduate at the University of Arizona and Statistics undergrad
 
 ### [DNA Methylation Bayesian Structure Learning](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
 
-Bayesian-network structure learning across 121 ENCODE datasets, with exhaustive three-node DAG scoring, adjacent-window compatibility analysis, and methylation-state transition modeling. I am the main researcher under the supervision of Prof. Pearson Antony.
+Tests whether local dependence structures remain stable when a CpG window moves by one site. Across 121 ENCODE datasets, I built exhaustive three-node DAG scoring, adjacent-window compatibility analysis, and methylation-state transition modeling under the supervision of Prof. Pearson Antony; BDeu produced the highest structural agreement under both reported weighting schemes.
 
 ### [Chronic Care Pathway Risk Modeling](https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling)
 
@@ -39,7 +39,7 @@ A Node.js and JavaScript platform that turns structured agricultural-product inf
 
 ### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
-An interactive prototype for route replay, geofencing, event logging, tiered risk prompts, and response planning across simulated asset-security scenarios. I led the product-technology direction and maintained the system prototype; overall project coordination was handled by the team lead.
+An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across three simulated asset-security scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. The project was recognized as a provincial outstanding entrepreneurship project and received an RMB 15,000 university grant.
 
 ## Selected Course Projects
 
@@ -57,6 +57,8 @@ An interactive prototype for route replay, geofencing, event logging, tiered ris
 
 ## Leadership & Athletics
 
-Executive President of the CUEB School of Statistics and Data Science Student Union; men’s basketball team captain; runner-up in the men’s 400 m at the 2024 University Sports Meet with a 56-second finish, meeting the national Level III athlete benchmark. I also placed third in the 400 m at the 2023 Freshman Sports Meet and fourth in the 1,500 m at the 2024 University Sports Meet.
+**Executive President, CUEB School of Statistics and Data Science Student Union (2024–2026).** Led student-union planning and cross-team delivery for academic, cultural, and orientation activities. Organized the Fangting Forum, orientation programs, and related events reaching nearly 1,000 students; coordinated the School’s participation in the December 9 Chorus Competition, which received a Merit Award; and represented students in exchanges with visiting delegations from George Mason University and the University of Alberta, sharing academic and campus experience.
+
+**Athletics.** Men’s basketball team captain; led the team to third place in the Faculty Cup, its best result in team history, and was selected for the university All-Star roster. Runner-up in the men’s 400 m at the 2024 University Sports Meet with a 56-second finish, meeting the national Level III athlete benchmark; also placed third in the 400 m at the 2023 Freshman Sports Meet and fourth in the 1,500 m at the 2024 University Sports Meet.
 
 **Selected tools:** Python, R, SQL, JavaScript, Node.js, NumPy, pandas, scikit-learn, LightGBM, SQLite, Haystack, Napari, Fiji, SPSS, FineBI, and Excel.
