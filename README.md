@@ -31,7 +31,7 @@ Compared five classifiers on approximately 150,000 borrower records under substa
 
 ### [Small-Sample A/B Testing System](https://github.com/haonan-li-source/small-sample-ab-testing-system)
 
-A dual-stream framework that separates adaptive traffic allocation from randomized validation in small-sample and cold-start experiments. I led the project and am the first-named inventor on the published Chinese patent application, alongside five co-inventors.
+A dual-stream framework that separates adaptive traffic allocation from randomized validation in small-sample and cold-start experiments. I led the project and am the first-named inventor on the published Chinese patent application.
 
 ### [Xiangchan AI Operations Platform](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 

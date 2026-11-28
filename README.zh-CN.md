@@ -31,7 +31,7 @@
 
 ### [小样本 A/B 测试系统](https://github.com/haonan-li-source/small-sample-ab-testing-system)
 
-面向小样本和冷启动实验，采用“自适应主分流 + 独立随机验证”的双流框架。我担任项目负责人和第一发明人；该公开专利申请还包括五位共同发明人。
+面向小样本和冷启动实验，采用“自适应主分流 + 独立随机验证”的双流框架。我担任项目负责人和第一发明人，该发明专利申请已公开。
 
 ### [乡产 AI 操盘手](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
