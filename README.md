@@ -4,8 +4,8 @@
 
 Data Science undergraduate at the University of Arizona and Statistics undergraduate at Capital University of Economics and Business. My work spans statistical inference, machine learning, biomedical data, and decision systems, with an emphasis on reproducible analysis and clearly evaluated results.
 
-- **University of Arizona:** B.S. in Data Science, **ranked first in the major**
-- **Capital University of Economics and Business:** B.S. in Statistics, **ranked second in the major**
+- **University of Arizona:** B.S. in Data Science, GPA **4.00/4.00**, **ranked first in the major**
+- **Capital University of Economics and Business:** B.S. in Statistics, GPA **4.27/5.00**, **ranked second in the major**
 
 [Portfolio](https://haonan-li-source.github.io/lihaonan.github.io/) · [Email](mailto:haonanli27@163.com)
 
@@ -35,7 +35,7 @@ A dual-stream framework that separates adaptive traffic allocation from randomiz
 
 ### [Xiangchan AI Operations Platform](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
-A Node.js and JavaScript platform that turns structured agricultural-product information into reviewable operating plans, with source records, confidence indicators, human confirmation, and offline fallback. I was project lead and full-stack developer in a five-person team. The project received First Prize in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Capital University Student Entrepreneurship Plan Competition.
+A Node.js and JavaScript platform that turns structured agricultural-product information into reviewable operating plans, with source records, confidence indicators, human confirmation, and offline fallback. I was project lead and full-stack developer in a five-person team. The project received First Prize in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition.
 
 ### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
@@ -50,10 +50,10 @@ An interactive decision-support prototype for route replay, geofencing, event lo
 
 ## Experience Highlights
 
-- **[Research Internship — Chinese Institute for Brain Research](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — multimodal single-neuron analysis spanning functional imaging, 3D microscopy, gene-expression measurements, annotation quality control, and exploratory clustering.
-- **[Investment Research and Data Analysis Internship — Huaneng Investment Management](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — energy investment research, survey analysis, source-traceable retrieval, and A-share IPO analytics.
-- **[Data Analysis Internship — TRS Information Technology](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/trs/)** — SQL data integration, business-metric design, reconciliation, and FineBI dashboard development.
-- **[Statistical Analysis Internship — Dadong District Statistics Bureau](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/dadong/)** — enterprise and investment-data validation, growth calculations, monitoring ledgers, and forecast support.
+- **[Research Internship — Chinese Institute for Brain Research](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — linked functional imaging, 3D microscopy, and EASI-FISH measurements through signal-level review and ROI–gene analysis; corrected spot identification agreed with visually verified fluorescence signals at approximately 90%–95%.
+- **[Investment Research and Data Analysis Internship — Huaneng Investment Management](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — built energy-sector research frameworks, a 13-region photovoltaic panel, a source-traceable retrieval prototype, and a 472-IPO dataset spanning four boards and 31 industries.
+- **[Data Analysis Internship — TRS Information Technology](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/trs/)** — integrated sales data with SQL and independently built a reconciled FineBI dashboard covering approximately 137,900 units and RMB 18.01 million in sales.
+- **[Statistical Analysis Internship — Dadong District Statistics Bureau](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/dadong/)** — validated enterprise and fixed-asset investment records, calculated growth and contribution measures, and supported monthly and quarterly forecasting and priority-project monitoring.
 
 ## Leadership & Athletics
 
@@ -61,4 +61,8 @@ An interactive decision-support prototype for route replay, geofencing, event lo
 
 **Athletics.** Men’s basketball team captain; led the team to third place in the Faculty Cup, its best result in team history, and was selected for the university All-Star roster. Runner-up in the men’s 400 m at the 2024 University Sports Meet with a 56-second finish, meeting the national Level III athlete benchmark; also placed third in the 400 m at the 2023 Freshman Sports Meet and fourth in the 1,500 m at the 2024 University Sports Meet.
 
-**Selected tools:** Python, R, SQL, JavaScript, Node.js, NumPy, pandas, scikit-learn, LightGBM, SQLite, Haystack, Napari, Fiji, SPSS, FineBI, and Excel.
+**Methods:** Bayesian networks, clustering, imbalanced classification, probability calibration, nonparametric inference, time-series analysis, experimentation, bootstrap, and SHAP.
+
+**Selected tools:** Python, R, SQL, JavaScript, C++, Linux, Docker, Node.js, NumPy, pandas, scikit-learn, LightGBM, SQLite, Haystack, Napari, Fiji, SPSS, FineBI, and Excel.
+
+**Selected credentials:** Data Analyst Skills Certificate; National Professional Certificate in Market Research and Analysis.

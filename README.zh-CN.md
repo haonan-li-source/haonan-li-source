@@ -4,8 +4,8 @@
 
 亚利桑那大学数据科学专业、首都经济贸易大学统计学专业本科生。我的工作涵盖统计推断、机器学习、生物医学数据与决策系统，重视可复现分析和经过清晰评估的结果。
 
-- **亚利桑那大学：**数据科学理学学士，**专业排名第一**
-- **首都经济贸易大学：**统计学理学学士，**专业排名第二**
+- **亚利桑那大学：**数据科学理学学士，GPA **4.00/4.00**，**专业排名第一**
+- **首都经济贸易大学：**统计学理学学士，GPA **4.27/5.00**，**专业排名第二**
 
 [个人作品集](https://haonan-li-source.github.io/lihaonan.github.io/) · [邮箱](mailto:haonanli27@163.com)
 
@@ -50,10 +50,10 @@
 
 ## 实习与应用经历
 
-- **[科研实习｜北京脑科学与类脑研究所](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — 多模态单神经元分析，涉及功能成像、三维显微图像、基因表达测量、标注质控和探索性聚类。
-- **[投资研究与数据分析实习｜华能投资管理有限公司](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — 能源投资研究、问卷分析、可追溯检索及 A 股 IPO 分析。
-- **[数据分析实习｜拓尔思信息技术有限公司](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/trs/)** — SQL 数据整合、业务指标设计、数据核对和 FineBI 看板开发。
-- **[统计分析实习｜沈阳市大东区统计局](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/dadong/)** — 企业及投资数据核验、增速计算、监测台账和预测支持。
+- **[科研实习｜北京脑科学与类脑研究所](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — 连接功能成像、三维显微图像与 EASI-FISH 测量，完成人工复核和 ROI–基因分析；修正后的点位识别与目视确认荧光信号约有 90%–95% 一致。
+- **[投资研究与数据分析实习｜华能投资管理有限公司](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — 建立能源行业研究框架与覆盖 13 个地区的光伏供需面板，参与可追溯检索原型，并构建覆盖四个板块、31 个行业的 472 个 A 股 IPO 数据集。
+- **[数据分析实习｜拓尔思信息技术有限公司](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/trs/)** — 使用 SQL 整合销售数据，独立搭建并核对 FineBI 仪表盘，覆盖约 137,900 件销量和 1,801 万元销售额。
+- **[统计分析实习｜沈阳市大东区统计局](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/dadong/)** — 校验企业经营与固定资产投资记录，计算增长和贡献指标，并支持月度、季度预测及重点项目监测。
 
 ## 领导力与体育
 
@@ -61,4 +61,8 @@
 
 **体育经历。** 担任男子篮球队队长，带队获院系杯季军、创造队史最佳成绩，并入选校级全明星阵容；以 56 秒获 2024 年校运会男子 400 米亚军，成绩达到国家三级运动员标准；另获 2023 年新生运动会男子 400 米季军、2024 年校运会男子 1500 米第四名。
 
-**主要工具：**Python、R、SQL、JavaScript、Node.js、NumPy、pandas、scikit-learn、LightGBM、SQLite、Haystack、Napari、Fiji、SPSS、FineBI、Excel。
+**主要方法：**贝叶斯网络、聚类、不平衡分类、概率校准、非参数推断、时间序列分析、实验设计、Bootstrap、SHAP。
+
+**主要工具：**Python、R、SQL、JavaScript、C++、Linux、Docker、Node.js、NumPy、pandas、scikit-learn、LightGBM、SQLite、Haystack、Napari、Fiji、SPSS、FineBI、Excel。
+
+**代表性资质：**初级数据分析师证书、全国市场调查与分析专业技能证书。
