@@ -35,7 +35,7 @@ A dual-stream framework that separates adaptive traffic allocation from randomiz
 
 ### [Xiangchan AI Operations Platform](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
-A Node.js and JavaScript platform that turns structured agricultural-product information into reviewable operating plans, with source records, confidence indicators, human confirmation, and offline fallback. I was project lead and full-stack developer in a five-person team. The project received First Prize in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition.
+A Node.js and JavaScript platform designed around a **One Person Company** workflow: one rural entrepreneur can move from product intake to channel planning, content drafting, risk review, and export through a guided interface, with source records, confidence indicators, human confirmation, and offline fallback. I was project lead and full-stack developer in a five-person team. The project received **First Prize** in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition.
 
 ### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
@@ -43,9 +43,9 @@ An interactive decision-support prototype for route replay, geofencing, event lo
 
 ## Selected Course Projects
 
+- **[Financial News Sentiment and the S&P 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — a team capstone comparing multiple sentiment methods under time-aware prediction and backtest evaluation; I led threshold, regime, and robustness analysis and contributed to the shared modeling, interpretation, and final integration.
 - **[U.S. Inflation and Macroeconomic Factors](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — a reproducible FRED time-series workflow using AR models, Newey-West inference, diagnostics, and robustness analysis.
 - **[Nonparametric Sleep and Lifestyle Analysis](https://github.com/haonan-li-source/nonparametric-sleep-health)** — a two-author project using rank-based tests, post-hoc comparisons, effect estimates, kernel density estimation, and nonparametric smoothing.
-- **[Financial News Sentiment and the S&P 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — a team capstone comparing multiple sentiment methods under time-aware prediction and backtest evaluation; I led threshold, regime, and robustness analysis and contributed to the shared modeling, interpretation, and final integration.
 - **[Tucson Yelp Sentiment Analysis](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — a two-author course project using VADER, TextBlob, temporal review patterns, and customer segmentation.
 
 ## Experience Highlights
