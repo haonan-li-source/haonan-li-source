@@ -19,27 +19,27 @@ Data Science undergraduate at the University of Arizona and Statistics undergrad
 
 ### [DNA Methylation Bayesian Structure Learning](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
 
-Tests whether local dependence structures remain stable when a CpG window moves by one site. Across 121 ENCODE datasets, I built exhaustive three-node DAG scoring, adjacent-window compatibility analysis, and methylation-state transition modeling under the supervision of Prof. Pearson Antony; BDeu produced the highest structural agreement under both reported weighting schemes.
+Tests whether local dependence structures remain stable when a CpG window moves by one site. Across 121 ENCODE datasets, I scored all 25 three-node DAGs and compared 461,271 adjacent-window pairs; BDeu produced the highest agreement under both reported weighting schemes. I also extended a birth–death model over methylation-count classes to eight ordered CpG states and derived its stationary joint distribution, showing that exchangeability does not imply CpG independence and that class dynamics alone cannot identify a unique sparse or causal network.
 
 ### [Chronic Care Pathway Risk Modeling](https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling)
 
-Converted longitudinal healthcare records into disease-specific pathways, patient segments, and a calibrated acute-event risk model. I served as project lead and chief data analyst in the competition team; the work received the 2026 ASA DataFest Best Insight Award and a Beijing Division Second Prize in the National College Student Statistical Modeling Competition.
+Converted 7.68 million longitudinal healthcare encounters into 65,705 disease-specific pathways and developed a temporally validated acute-event model. The final LightGBM model reached a PR-AUC of 0.187, approximately 3.1 times the positive-class baseline, while the highest-risk decile captured 33.7% of acute events. I served as project lead and chief data analyst; the work received the 2026 ASA DataFest Best Insight Award and a Beijing Division Second Prize in the National College Student Statistical Modeling Competition.
 
 ### [Personal Credit Default Risk Modeling](https://github.com/haonan-li-source/personal-credit-default-risk-modeling)
 
-Compared five classifiers on approximately 150,000 borrower records under substantial class imbalance. I completed the study as independent researcher and sole author; the paper was published in *ITM Web of Conferences*.
+Compared five classifiers on approximately 150,000 borrower records under substantial class imbalance using leakage-aware preprocessing and cross-validation. Random forest achieved the highest ROC-AUC at 0.8391, while LightGBM improved F1 by 54% over logistic regression and exposed the operational trade-off between detecting defaults and incorrectly flagging lower-risk borrowers. I completed the study as independent researcher and sole author; the paper was published in *ITM Web of Conferences*.
 
 ### [Small-Sample A/B Testing System](https://github.com/haonan-li-source/small-sample-ab-testing-system)
 
-A dual-stream framework that separates adaptive traffic allocation from randomized validation in small-sample and cold-start experiments. I led the project and am the first-named inventor on the published Chinese patent application.
+A dual-stream experimentation framework that separates adaptive traffic allocation from independent randomized validation in small-sample and cold-start settings. Confidence-aware shrinkage stabilizes sparse estimates, while historical-prior transfer supports new experiments without allowing prior data to replace contemporaneous evidence. I led the project and am the first-named inventor on the published Chinese patent application.
 
 ### [Xiangchan AI Operations Platform](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
-A Node.js and JavaScript platform designed around a **One Person Company** workflow: one rural entrepreneur can move from product intake to channel planning, content drafting, risk review, and export through a guided interface, with source records, confidence indicators, human confirmation, and offline fallback. I was project lead and full-stack developer in a five-person team. The project received **First Prize** in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition.
+A Node.js and JavaScript platform that enables a single rural entrepreneur to move from product intake to channel planning, content drafting, risk review, and export through one guided workflow. Source records, confidence indicators, human confirmation, and offline fallback lower the technical barrier while keeping outputs reviewable. I was project lead and full-stack developer in a five-person team; the project received First Prize in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition.
 
 ### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
-An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across three simulated asset-security scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an **Outstanding** completion rating, and received an **RMB 15,000 university entrepreneurship grant**.
+An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across e-bike, luggage, and high-value asset scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an Outstanding completion rating, and received an RMB 15,000 university entrepreneurship grant.
 
 ## Selected Course Projects
 
