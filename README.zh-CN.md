@@ -2,7 +2,7 @@
 
 # 李昊男
 
-亚利桑那大学数据科学专业、首都经济贸易大学统计学专业本科生。我的工作涵盖统计推断、机器学习、生物医学数据与决策系统，重视可复现分析和经过清晰评估的结果。
+亚利桑那大学数据科学专业、首都经济贸易大学统计学专业本科生。我运用统计建模、机器学习与可复现工程方法，将复杂数据转化为可评估、可解释并能实际使用的决策依据。
 
 - **亚利桑那大学：**数据科学理学学士，GPA **4.00/4.00**，**专业排名第一**
 - **首都经济贸易大学：**统计学理学学士，GPA **4.27/5.00**，**专业排名第二**
@@ -13,31 +13,43 @@
 
 **荣誉与资质：**本科期间累计获得60余项荣誉与资质，包括11项国家级或国际级、6项省市级以及40余项校院级荣誉，涵盖学术竞赛、科研创新、领导力、志愿服务与体育。
 
-**本主页涵盖：**统计基础与实验设计；机器学习与数据流程；计算生物学、健康与神经科学数据；金融与商业分析；以及应用型决策支持系统。
+**三条能力主线：**统计推断与实验设计；预测建模与风险分析；应用型 AI 与决策系统。
 
 ## 核心科研与创新项目
 
-### [DNA 甲基化贝叶斯结构学习](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
+### 统计推断与实验设计
+
+围绕结构、依赖关系、不确定性与实验有效性，设计可检验、可辩护的分析方案。
+
+#### [DNA 甲基化贝叶斯结构学习](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
 
 检验 CpG 窗口每移动一个位点时局部依赖结构是否仍然稳定。基于 121 个 ENCODE 数据集，我对全部 25 种三节点 DAG 进行评分，并比较 461,271 对相邻窗口；BDeu 在两种统计口径下均得到最高一致率。我还将基于甲基化位点数量的生灭过程扩展至八个有序 CpG 状态并推导其稳态联合分布，说明可交换性并不等同于位点独立，且仅凭类别转移动力学无法识别唯一的稀疏或因果网络。
 
-### [慢病诊疗路径与急性事件风险建模](https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling)
-
-将 768 万条纵向就诊记录重构为 65,705 条疾病诊疗路径，并建立经过时间验证的急性事件风险模型。最终 LightGBM 的 PR-AUC 为 0.187，约为阳性率基线的 3.1 倍；风险最高的 10% 人群覆盖 33.7% 的急性事件。我在团队中担任项目负责人和首席数据分析师；项目获得 2026 ASA DataFest Best Insight Award 和全国大学生统计建模大赛北京赛区二等奖。
-
-### [个人信用违约风险建模](https://github.com/haonan-li-source/personal-credit-default-risk-modeling)
-
-在约 15 万条借款人记录上，通过防止数据泄漏的预处理与交叉验证比较五类分类模型。随机森林取得最高 ROC-AUC（0.8391），LightGBM 的 F1 较逻辑回归提升 54%，并揭示识别违约者与误判低风险借款人之间的业务取舍。我作为独立研究者和唯一作者完成论文，成果发表于 *ITM Web of Conferences*。
-
-### [小样本 A/B 测试系统](https://github.com/haonan-li-source/small-sample-ab-testing-system)
+#### [小样本 A/B 测试系统](https://github.com/haonan-li-source/small-sample-ab-testing-system)
 
 面向小样本和冷启动实验，设计“自适应主分流 + 独立随机验证”的双流框架；以置信度收缩稳定稀疏估计，并通过历史先验迁移支持新实验，同时避免历史数据取代当期证据。我担任项目负责人和第一发明人，该发明专利申请已公开。
 
-### [乡产 AI 操盘手](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
+### 预测建模与风险分析
+
+面向医疗与金融决策，完成模型构建、验证、校准、比较与结果解释。
+
+#### [慢病诊疗路径与急性事件风险建模](https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling)
+
+将 768 万条纵向就诊记录重构为 65,705 条疾病诊疗路径，并建立经过时间验证的急性事件风险模型。最终 LightGBM 的 PR-AUC 为 0.187，约为阳性率基线的 3.1 倍；风险最高的 10% 人群覆盖 33.7% 的急性事件。我在团队中担任项目负责人和首席数据分析师；项目获得 2026 ASA DataFest Best Insight Award 和全国大学生统计建模大赛北京赛区二等奖。
+
+#### [个人信用违约风险建模](https://github.com/haonan-li-source/personal-credit-default-risk-modeling)
+
+在约 15 万条借款人记录上，通过防止数据泄漏的预处理与交叉验证比较五类分类模型。随机森林取得最高 ROC-AUC（0.8391），LightGBM 的 F1 较逻辑回归提升 54%，并揭示识别违约者与误判低风险借款人之间的业务取舍。我作为独立研究者和唯一作者完成论文，成果发表于 *ITM Web of Conferences*。
+
+### 应用型 AI 与决策系统
+
+将分析逻辑转化为面向真实使用场景的可复核工具与引导式工作流程。
+
+#### [乡产 AI 操盘手](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
 使用 Node.js 与 JavaScript 构建面向乡村经营者的一体化运营平台，使单个使用者可以沿引导式流程完成产品录入、渠道规划、内容生成、风险复核和成果导出。系统保留来源记录、字段置信度、人工确认和离线兜底，在降低使用门槛的同时保证结果可复核。我在五人团队中担任项目负责人和全栈开发者；项目获得“青创北京”2026 年“挑战杯”首都大学生创业计划竞赛“青智未来”专项赛一等奖。
 
-### [SafeTrace 资产安全平台](https://github.com/haonan-li-source/safetrace-asset-security-platform)
+#### [SafeTrace 资产安全平台](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
 面向电动车、行李和高价值资产三类模拟安全场景的交互式决策原型，涵盖路线回放、电子围栏、事件日志、分级风险解释和响应建议。我在五人团队中负责技术方向，并参与产品规划、场景设计、规则逻辑、验证及最终材料。SafeTrace 作为北京市级大学生创新创业训练计划项目完成，获评优秀结项，并获得人民币 15,000 元校级创业项目资助。
 

@@ -2,7 +2,7 @@
 
 # Haonan Li
 
-Data Science undergraduate at the University of Arizona and Statistics undergraduate at Capital University of Economics and Business. My work spans statistical inference, machine learning, biomedical data, and decision systems, with an emphasis on reproducible analysis and clearly evaluated results.
+Data Science undergraduate at the University of Arizona and Statistics undergraduate at Capital University of Economics and Business. I use statistical modeling, machine learning, and reproducible engineering to turn complex data into decisions that can be evaluated, explained, and used.
 
 - **University of Arizona:** B.S. in Data Science, GPA **4.00/4.00**, **ranked first in the major**
 - **Capital University of Economics and Business:** B.S. in Statistics, GPA **4.27/5.00**, **ranked second in the major**
@@ -13,31 +13,43 @@ Data Science undergraduate at the University of Arizona and Statistics undergrad
 
 **Recognition:** More than 60 honors and credentials during undergraduate study, including 11 at the national or international level, 6 at the provincial or municipal level, and more than 40 at the university or college level, spanning academic competitions, research and innovation, leadership, community service, and athletics.
 
-**Work represented here:** statistical foundations and experimentation; machine learning and data pipelines; computational biology, health, and neuroscience data; financial and business analytics; and applied decision-support systems.
+**Core capabilities:** statistical inference and experimentation; predictive modeling and risk analytics; and applied AI and decision systems.
 
 ## Featured Research & Innovation
 
-### [DNA Methylation Bayesian Structure Learning](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
+### Statistical Inference & Experimentation
+
+Designing defensible analyses for questions about structure, uncertainty, and experimental validity.
+
+#### [DNA Methylation Bayesian Structure Learning](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
 
 Tests whether local dependence structures remain stable when a CpG window moves by one site. Across 121 ENCODE datasets, I scored all 25 three-node DAGs and compared 461,271 adjacent-window pairs; BDeu produced the highest agreement under both reported weighting schemes. I also extended a birth–death model over methylation-count classes to eight ordered CpG states and derived its stationary joint distribution, showing that exchangeability does not imply CpG independence and that class dynamics alone cannot identify a unique sparse or causal network.
 
-### [Chronic Care Pathway Risk Modeling](https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling)
-
-Converted 7.68 million longitudinal healthcare encounters into 65,705 disease-specific pathways and developed a temporally validated acute-event model. The final LightGBM model reached a PR-AUC of 0.187, approximately 3.1 times the positive-class baseline, while the highest-risk decile captured 33.7% of acute events. I served as project lead and chief data analyst; the work received the 2026 ASA DataFest Best Insight Award and a Beijing Division Second Prize in the National College Student Statistical Modeling Competition.
-
-### [Personal Credit Default Risk Modeling](https://github.com/haonan-li-source/personal-credit-default-risk-modeling)
-
-Compared five classifiers on approximately 150,000 borrower records under substantial class imbalance using leakage-aware preprocessing and cross-validation. Random forest achieved the highest ROC-AUC at 0.8391, while LightGBM improved F1 by 54% over logistic regression and exposed the operational trade-off between detecting defaults and incorrectly flagging lower-risk borrowers. I completed the study as independent researcher and sole author; the paper was published in *ITM Web of Conferences*.
-
-### [Small-Sample A/B Testing System](https://github.com/haonan-li-source/small-sample-ab-testing-system)
+#### [Small-Sample A/B Testing System](https://github.com/haonan-li-source/small-sample-ab-testing-system)
 
 A dual-stream experimentation framework that separates adaptive traffic allocation from independent randomized validation in small-sample and cold-start settings. Confidence-aware shrinkage stabilizes sparse estimates, while historical-prior transfer supports new experiments without allowing prior data to replace contemporaneous evidence. I led the project and am the first-named inventor on the published Chinese patent application.
 
-### [Xiangchan AI Operations Platform](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
+### Predictive Modeling & Risk Analytics
+
+Building, validating, and interpreting models for consequential healthcare and financial decisions.
+
+#### [Chronic Care Pathway Risk Modeling](https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling)
+
+Converted 7.68 million longitudinal healthcare encounters into 65,705 disease-specific pathways and developed a temporally validated acute-event model. The final LightGBM model reached a PR-AUC of 0.187, approximately 3.1 times the positive-class baseline, while the highest-risk decile captured 33.7% of acute events. I served as project lead and chief data analyst; the work received the 2026 ASA DataFest Best Insight Award and a Beijing Division Second Prize in the National College Student Statistical Modeling Competition.
+
+#### [Personal Credit Default Risk Modeling](https://github.com/haonan-li-source/personal-credit-default-risk-modeling)
+
+Compared five classifiers on approximately 150,000 borrower records under substantial class imbalance using leakage-aware preprocessing and cross-validation. Random forest achieved the highest ROC-AUC at 0.8391, while LightGBM improved F1 by 54% over logistic regression and exposed the operational trade-off between detecting defaults and incorrectly flagging lower-risk borrowers. I completed the study as independent researcher and sole author; the paper was published in *ITM Web of Conferences*.
+
+### Applied AI & Decision Systems
+
+Turning analytical logic into reviewable tools and guided workflows for real operating contexts.
+
+#### [Xiangchan AI Operations Platform](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
 A Node.js and JavaScript platform that enables a single rural entrepreneur to move from product intake to channel planning, content drafting, risk review, and export through one guided workflow. Source records, confidence indicators, human confirmation, and offline fallback lower the technical barrier while keeping outputs reviewable. I was project lead and full-stack developer in a five-person team; the project received First Prize in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition.
 
-### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
+#### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
 An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across e-bike, luggage, and high-value asset scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an Outstanding completion rating, and received an RMB 15,000 university entrepreneurship grant.
 
