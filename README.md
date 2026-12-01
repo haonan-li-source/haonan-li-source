@@ -39,7 +39,7 @@ A Node.js and JavaScript platform designed around a **One Person Company** workf
 
 ### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
-An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across three simulated asset-security scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. SafeTrace was completed as a Beijing municipal-level entrepreneurship training project and received an Outstanding completion rating.
+An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across three simulated asset-security scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an **Outstanding** completion rating, and received an **RMB 15,000 university entrepreneurship grant**.
 
 ## Selected Course Projects
 
