@@ -13,11 +13,11 @@ Data Science undergraduate at the University of Arizona and Statistics undergrad
 
 **Recognition:** More than 60 honors and credentials during undergraduate study, including 11 at the national or international level, 6 at the provincial or municipal level, and more than 40 at the university or college level, spanning academic competitions, research and innovation, leadership, community service, and athletics.
 
-## Featured Research & Innovation
+## Selected Research & Projects
 
-### Statistical Inference & Experimentation
+### Statistical Inference, Experimentation & Study Design
 
-Designing defensible analyses for questions about structure, uncertainty, and experimental validity.
+Designing defensible analyses for questions about structure, uncertainty, study design, and experimental validity.
 
 #### [DNA Methylation Bayesian Structure Learning](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
 
@@ -27,9 +27,9 @@ Tests whether local dependence structures remain stable when a CpG window moves 
 
 A dual-stream experimentation framework that separates adaptive traffic allocation from independent randomized validation in small-sample and cold-start settings. Confidence-aware shrinkage stabilizes sparse estimates, while historical-prior transfer supports new experiments without allowing prior data to replace contemporaneous evidence. I led the project and am the first-named inventor on the published Chinese patent application.
 
-### Predictive Modeling & Risk Analytics
+### Machine Learning & Predictive Analytics
 
-Building, validating, and interpreting models for consequential healthcare and financial decisions.
+Building, validating, and interpreting machine-learning models for consequential healthcare and financial decisions.
 
 #### [Chronic Care Pathway Risk Modeling](https://github.com/haonan-li-source/chronic-care-pathway-risk-modeling)
 
@@ -39,9 +39,9 @@ Converted 7.68 million longitudinal healthcare encounters into 65,705 disease-sp
 
 Compared five classifiers on approximately 150,000 borrower records under substantial class imbalance using leakage-aware preprocessing and cross-validation. Random forest achieved the highest ROC-AUC at 0.8391, while LightGBM improved F1 by 54% over logistic regression and exposed the operational trade-off between detecting defaults and incorrectly flagging lower-risk borrowers. I completed the study as independent researcher and sole author; the paper was published in *ITM Web of Conferences*.
 
-### Applied AI & Decision Systems
+### Decision Analytics & Data Systems
 
-Turning analytical logic into reviewable tools and guided workflows for real operating contexts.
+Turning analytical logic into reviewable data systems and guided workflows for real operating contexts.
 
 #### [Xiangchan AI Operations Platform](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
