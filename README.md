@@ -13,8 +13,6 @@ Data Science undergraduate at the University of Arizona and Statistics undergrad
 
 **Recognition:** More than 60 honors and credentials during undergraduate study, including 11 at the national or international level, 6 at the provincial or municipal level, and more than 40 at the university or college level, spanning academic competitions, research and innovation, leadership, community service, and athletics.
 
-**Core capabilities:** statistical inference and experimentation; predictive modeling and risk analytics; and applied AI and decision systems.
-
 ## Featured Research & Innovation
 
 ### Statistical Inference & Experimentation
