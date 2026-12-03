@@ -37,7 +37,7 @@ Converted 7.68 million longitudinal healthcare encounters into 65,705 disease-sp
 
 #### [Personal Credit Default Risk Modeling](https://github.com/haonan-li-source/personal-credit-default-risk-modeling)
 
-Compared five classifiers on approximately 150,000 borrower records under substantial class imbalance using leakage-aware preprocessing and cross-validation. Random forest achieved the highest ROC-AUC at 0.8391, while LightGBM improved F1 by 54% over logistic regression and exposed the operational trade-off between detecting defaults and incorrectly flagging lower-risk borrowers. I completed the study as independent researcher and sole author; the paper was published in *ITM Web of Conferences*.
+Compared five classifiers on approximately 150,000 borrower records under substantial class imbalance using leakage-aware preprocessing and a common held-out test set. Random forest achieved the highest ROC-AUC at 0.8391, while LightGBM improved F1 by 54% over logistic regression and exposed the operational trade-off between detecting defaults and incorrectly flagging lower-risk borrowers. I completed the study as independent researcher and sole author; the paper was published in *ITM Web of Conferences*.
 
 ### Decision Analytics & Data Systems
 
