@@ -21,7 +21,7 @@ Designing defensible analyses for questions about structure, uncertainty, study 
 
 #### [DNA Methylation Bayesian Structure Learning](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
 
-Tests whether local dependence structures remain stable when a CpG window moves by one site. Across 121 ENCODE datasets, I scored all 25 three-node DAGs and compared 461,271 adjacent-window pairs; BDeu produced the highest agreement under both reported weighting schemes. I also extended a birth–death model over methylation-count classes to eight ordered CpG states and derived its stationary joint distribution, showing that exchangeability does not imply CpG independence and that class dynamics alone cannot identify a unique sparse or causal network.
+Tests whether local dependence structures remain stable when a CpG window moves by one site. Across 121 ENCODE datasets, I scored all 25 three-node DAGs and compared 461,271 adjacent-window pairs; BDeu produced the highest agreement under both reported weighting schemes. Separately, I expanded a methylation-class birth–death model to eight ordered states and derived its stationary joint distribution under a position-exchangeability assumption. The derivation shows why class dynamics alone cannot identify a unique sparse or causal network.
 
 #### [Small-Sample A/B Testing System](https://github.com/haonan-li-source/small-sample-ab-testing-system)
 
