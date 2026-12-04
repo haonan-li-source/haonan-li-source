@@ -58,7 +58,7 @@
 - **[睡眠与生活方式的非参数分析](https://github.com/haonan-li-source/nonparametric-sleep-health)** — 两人合作项目，采用秩检验、事后比较、效应估计、核密度估计和非参数平滑。
 - **[图森 Yelp 评论情绪分析](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — 两人合作课程项目，使用 VADER、TextBlob、评论时间模式和用户分群。
 
-## 实习与应用经历
+## 精选实习经历
 
 - **[科研实习｜北京脑科学与类脑研究所](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — 连接功能成像、三维显微图像与 EASI-FISH 测量，完成人工复核和 ROI–基因分析；修正后的点位识别与目视确认荧光信号约有 90%–95% 一致。
 - **[投资研究与数据分析实习｜华能投资管理有限公司](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — 建立能源行业研究框架与覆盖 13 个地区的光伏供需面板，参与可追溯检索原型，并构建覆盖四个板块、31 个行业的 472 个 A 股 IPO 数据集。

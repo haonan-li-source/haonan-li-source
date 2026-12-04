@@ -58,7 +58,7 @@ An interactive decision-support prototype for route replay, geofencing, event lo
 - **[Nonparametric Sleep and Lifestyle Analysis](https://github.com/haonan-li-source/nonparametric-sleep-health)** — a two-author project using rank-based tests, post-hoc comparisons, effect estimates, kernel density estimation, and nonparametric smoothing.
 - **[Tucson Yelp Sentiment Analysis](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — a two-author course project using VADER, TextBlob, temporal review patterns, and customer segmentation.
 
-## Experience Highlights
+## Selected Internship Experience
 
 - **[Research Internship — Chinese Institute for Brain Research](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/cibr/)** — linked functional imaging, 3D microscopy, and EASI-FISH measurements through signal-level review and ROI–gene analysis; corrected spot identification agreed with visually verified fluorescence signals at approximately 90%–95%.
 - **[Investment Research and Data Analysis Internship — Huaneng Investment Management](https://haonan-li-source.github.io/lihaonan.github.io/projects/internships/huaneng/)** — built energy-sector research frameworks, a 13-region photovoltaic panel, a source-traceable retrieval prototype, and a 472-IPO dataset spanning four boards and 31 industries.
