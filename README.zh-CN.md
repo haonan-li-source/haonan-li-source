@@ -47,15 +47,13 @@
 
 使用 Node.js 与 JavaScript 构建面向乡村经营者的网页运营平台，让一个人就能沿引导流程完成产品录入、渠道规划、内容生成、风险复核和成果导出。系统保留来源记录、字段置信度和人工确认，外部服务不可用时可切换到本地规则。我在五人团队中担任项目负责人和全栈开发者。项目获得“青创北京”2026 年“挑战杯”首都大学生创业计划竞赛“青智未来”专项赛一等奖。
 
-[打开在线演示](https://fengsheng.onrender.com/)
-
 #### [SafeTrace 资产安全平台](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
 面向电动车、行李和高价值资产三类模拟安全场景的交互式决策原型，涵盖路线回放、电子围栏、事件日志、分级风险解释和响应建议。我在五人团队中负责技术方向，并参与产品规划、场景设计、规则逻辑、验证及最终材料。SafeTrace 作为北京市级大学生创新创业训练计划项目完成，获评优秀结项，并获得人民币 15,000 元校级创业项目资助。
 
 ## 精选课程项目
 
-- **[金融新闻情绪与标普 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — 团队毕业设计，我主要负责阈值、市场阶段和稳健性分析。次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。[打开交互看板](https://haonan-li-source.github.io/lihaonan.github.io/demos/sp500-sentiment/)
+- **[金融新闻情绪与标普 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — 团队毕业设计，我主要负责阈值、市场阶段和稳健性分析。次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。
 - **[美国通胀与宏观因素分析](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — 在可复现的 FRED 时间序列分析中发现，美国通胀具有持续性，WTI 油价增速在计入其他因素后仍与 CPI 通胀呈正相关。
 - **[睡眠与生活方式的非参数分析](https://github.com/haonan-li-source/nonparametric-sleep-health)** — 两人合作项目。在 374 条记录中，睡眠时长和压力呈较强的负相关（Spearman ρ = −0.811）。
 - **[图森 Yelp 评论情绪分析](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — 两人合作课程项目，分析了 2,000 条评论，并从多次评论的用户中识别出四类匿名画像。

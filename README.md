@@ -47,15 +47,13 @@ Turning analytical logic into reviewable data systems and guided workflows for r
 
 A web-based AI platform that guides one rural entrepreneur through product intake, channel planning, content drafting, risk review, and export. Source records, confidence indicators, and human confirmation keep outputs reviewable, and the platform falls back to local rules when external services are unavailable. I was project lead and full-stack developer in a five-person team. The project received First Prize in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition.
 
-[Live demo (Chinese interface)](https://fengsheng.onrender.com/)
-
 #### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
 An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across e-bike, luggage, and high-value asset scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an Outstanding completion rating, and received an RMB 15,000 university entrepreneurship grant.
 
 ## Selected Course Projects
 
-- **[Financial News Sentiment and the S&P 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — a team capstone in which I led threshold, regime, and robustness analysis. The best balanced accuracy for next-day direction was 51.4%, close to chance. [Explore the interactive dashboard](https://haonan-li-source.github.io/lihaonan.github.io/demos/sp500-sentiment/)
+- **[Financial News Sentiment and the S&P 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — a team capstone in which I led threshold, regime, and robustness analysis. The best balanced accuracy for next-day direction was 51.4%, close to chance.
 - **[U.S. Inflation and Macroeconomic Factors](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — a reproducible FRED time-series study that found persistent inflation and a stable positive association between WTI oil-price growth and CPI inflation after accounting for the other variables in the model.
 - **[Nonparametric Sleep and Lifestyle Analysis](https://github.com/haonan-li-source/nonparametric-sleep-health)** — a two-author project that found a strong negative association between sleep duration and stress in a sample of 374 records (Spearman ρ = −0.811).
 - **[Tucson Yelp Sentiment Analysis](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — a two-author course project that analyzed 2,000 reviews and identified four anonymous profiles among reviewers who posted more than once.
