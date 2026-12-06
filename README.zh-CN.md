@@ -45,7 +45,9 @@
 
 #### [乡产 AI 操盘手](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
-使用 Node.js 与 JavaScript 构建面向乡村经营者的一体化运营平台，使单个使用者可以沿引导式流程完成产品录入、渠道规划、内容生成、风险复核和成果导出。系统保留来源记录、字段置信度、人工确认和离线兜底，在降低使用门槛的同时保证结果可复核。我在五人团队中担任项目负责人和全栈开发者；项目获得“青创北京”2026 年“挑战杯”首都大学生创业计划竞赛“青智未来”专项赛一等奖。
+使用 Node.js 与 JavaScript 构建面向乡村经营者的网页运营平台，让一个人就能沿引导流程完成产品录入、渠道规划、内容生成、风险复核和成果导出。系统保留来源记录、字段置信度和人工确认，外部服务不可用时可切换到本地规则。我在五人团队中担任项目负责人和全栈开发者。项目获得“青创北京”2026 年“挑战杯”首都大学生创业计划竞赛“青智未来”专项赛一等奖。
+
+[打开在线演示](https://fengsheng.onrender.com/)
 
 #### [SafeTrace 资产安全平台](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 

@@ -45,7 +45,9 @@ Turning analytical logic into reviewable data systems and guided workflows for r
 
 #### [Xiangchan AI Operations Platform](https://github.com/haonan-li-source/xiangchan-ai-operations-platform)
 
-A Node.js and JavaScript platform that enables a single rural entrepreneur to move from product intake to channel planning, content drafting, risk review, and export through one guided workflow. Source records, confidence indicators, human confirmation, and offline fallback lower the technical barrier while keeping outputs reviewable. I was project lead and full-stack developer in a five-person team; the project received First Prize in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition.
+A web-based AI platform that guides one rural entrepreneur through product intake, channel planning, content drafting, risk review, and export. Source records, confidence indicators, and human confirmation keep outputs reviewable, and the platform falls back to local rules when external services are unavailable. I was project lead and full-stack developer in a five-person team. The project received First Prize in the "Qingzhi Future" special track of the "Qingchuang Beijing" 2026 "Challenge Cup" Beijing College Student Entrepreneurship Plan Competition.
+
+[Live demo (Chinese interface)](https://fengsheng.onrender.com/)
 
 #### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
