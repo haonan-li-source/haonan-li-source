@@ -53,7 +53,7 @@
 
 ## 精选课程项目
 
-- **[金融新闻情绪与标普 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — 团队毕业设计，我主要负责阈值、市场阶段和稳健性分析。次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。
+- **[金融新闻情绪与标普 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — 团队毕业设计，我主要负责阈值、市场阶段和稳健性分析。次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。[打开交互看板](https://haonan-li-source.github.io/lihaonan.github.io/demos/sp500-sentiment/)
 - **[美国通胀与宏观因素分析](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — 在可复现的 FRED 时间序列分析中发现，美国通胀具有持续性，WTI 油价增速在计入其他因素后仍与 CPI 通胀呈正相关。
 - **[睡眠与生活方式的非参数分析](https://github.com/haonan-li-source/nonparametric-sleep-health)** — 两人合作项目。在 374 条记录中，睡眠时长和压力呈较强的负相关（Spearman ρ = −0.811）。
 - **[图森 Yelp 评论情绪分析](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — 两人合作课程项目，分析了 2,000 条评论，并从多次评论的用户中识别出四类匿名画像。

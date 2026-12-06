@@ -53,7 +53,7 @@ An interactive decision-support prototype for route replay, geofencing, event lo
 
 ## Selected Course Projects
 
-- **[Financial News Sentiment and the S&P 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — a team capstone in which I led threshold, regime, and robustness analysis. The best balanced accuracy for next-day direction was 51.4%, close to chance.
+- **[Financial News Sentiment and the S&P 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — a team capstone in which I led threshold, regime, and robustness analysis. The best balanced accuracy for next-day direction was 51.4%, close to chance. [Open the interactive dashboard](https://haonan-li-source.github.io/lihaonan.github.io/demos/sp500-sentiment/)
 - **[U.S. Inflation and Macroeconomic Factors](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — a reproducible FRED time-series study that found persistent inflation and a stable positive association between WTI oil-price growth and CPI inflation after accounting for the other variables in the model.
 - **[Nonparametric Sleep and Lifestyle Analysis](https://github.com/haonan-li-source/nonparametric-sleep-health)** — a two-author project that found a strong negative association between sleep duration and stress in a sample of 374 records (Spearman ρ = −0.811).
 - **[Tucson Yelp Sentiment Analysis](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — a two-author course project that analyzed 2,000 reviews and identified four anonymous profiles among reviewers who posted more than once.
