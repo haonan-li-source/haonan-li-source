@@ -7,7 +7,7 @@
 - **亚利桑那大学：**数据科学理学学士，GPA **4.00/4.00**，**专业排名第一**
 - **首都经济贸易大学：**统计学理学学士，GPA **4.27/5.00**，**专业排名第二**
 
-[个人作品集](https://haonan-li-source.github.io/lihaonan.github.io/) · [邮箱](mailto:haonanli27@163.com)
+[个人作品集](https://haonan-li-source.github.io/lihaonan.github.io/) · `haonanli27@163.com`
 
 **作品集概览：**10 项代表项目 · 4 段实习 · 1 篇已发表论文 · 1 项已公开专利申请
 
@@ -21,7 +21,7 @@
 
 #### [DNA 甲基化贝叶斯结构学习](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
 
-检验 CpG 窗口每移动一个位点时局部依赖结构是否仍然稳定。基于 121 个 ENCODE 数据集，我对全部 25 种三节点 DAG 进行评分，并比较 461,271 对相邻窗口；BDeu 在两种统计口径下均得到最高一致率。作为独立的理论分析，我将甲基化类别生灭模型扩展为八个有序状态，并在位置可交换假设下推导其平稳联合分布。该推导说明，仅凭类别转移动力学无法识别唯一的稀疏结构或因果方向。
+检验 CpG 窗口每移动一个位点时局部依赖结构是否仍然稳定。基于 121 个 ENCODE 数据集，我对全部 25 种三节点 DAG 进行评分，并比较 461,271 对相邻窗口；BDeu 在两种统计口径下均得到最高一致率，按窗口对数量加权后为 89.35%。作为独立的理论分析，我将甲基化类别生灭模型扩展为八个有序状态，并在位置可交换假设下推导其平稳联合分布。该推导说明，仅凭类别转移动力学无法识别唯一的稀疏结构或因果方向。
 
 #### [小样本 A/B 测试系统](https://github.com/haonan-li-source/small-sample-ab-testing-system)
 
@@ -51,14 +51,14 @@
 
 #### [SafeTrace 资产安全平台](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
-面向电动车、行李和高价值资产三类模拟安全场景的交互式决策原型，涵盖路线回放、电子围栏、事件日志、分级风险解释和响应建议。我在五人团队中负责技术方向，并参与产品规划、场景设计、规则逻辑、验证及最终材料。SafeTrace 作为北京市级大学生创新创业训练计划项目完成，获评优秀结项，并获得人民币 15,000 元校级创业项目资助。
+面向电动车、行李和高价值资产三类模拟安全场景的交互式决策原型，涵盖路线回放、电子围栏、事件日志、分级风险解释和响应建议。我在五人团队中负责技术方向，并参与产品规划、场景设计、规则逻辑、验证及最终材料。SafeTrace 作为北京市级大学生创新创业训练计划项目完成，获评优秀结项，并获得人民币 15,000 元校级创业项目资助。[体验模拟原型](https://haonan-li-source.github.io/lihaonan.github.io/demos/safetrace/)
 
 ## 精选课程项目
 
-- **[金融新闻情绪与标普 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — 团队顶点项目，在时间切分下比较多种情绪方法和回测结果；我主要负责阈值、市场状态和稳健性分析，并参与团队建模、结果解释和最终整合。
-- **[美国通胀与宏观因素分析](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — 使用 AR 模型、Newey-West 推断、诊断和稳健性分析构建可复现的 FRED 时间序列流程。
-- **[睡眠与生活方式的非参数分析](https://github.com/haonan-li-source/nonparametric-sleep-health)** — 两人合作项目，采用秩检验、事后比较、效应估计、核密度估计和非参数平滑。
-- **[图森 Yelp 评论情绪分析](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — 两人合作课程项目，使用 VADER、TextBlob、评论时间模式和用户分群。
+- **[金融新闻情绪与标普 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — 团队毕业设计，我主要负责阈值、市场阶段和稳健性分析。次日涨跌预测的最佳平衡准确率为 51.4%，接近随机基准。[打开交互看板](https://haonan-li-source.github.io/lihaonan.github.io/demos/sp500-sentiment/)
+- **[美国通胀与宏观因素分析](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — 在可复现的 FRED 时间序列分析中发现，美国通胀具有持续性，WTI 油价增速在计入其他因素后仍与 CPI 通胀呈正相关。
+- **[睡眠与生活方式的非参数分析](https://github.com/haonan-li-source/nonparametric-sleep-health)** — 两人合作项目。在 374 条记录中，睡眠时长和压力呈较强的负相关（Spearman ρ = −0.811）。
+- **[图森 Yelp 评论情绪分析](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — 两人合作课程项目，分析了 2,000 条评论，并从多次评论的用户中识别出四类匿名画像。
 
 ## 精选实习经历
 

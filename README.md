@@ -7,7 +7,7 @@ Data Science undergraduate at the University of Arizona and Statistics undergrad
 - **University of Arizona:** B.S. in Data Science, GPA **4.00/4.00**, **ranked first in the major**
 - **Capital University of Economics and Business:** B.S. in Statistics, GPA **4.27/5.00**, **ranked second in the major**
 
-[Portfolio](https://haonan-li-source.github.io/lihaonan.github.io/) · [Email](mailto:haonanli27@163.com)
+[Portfolio](https://haonan-li-source.github.io/lihaonan.github.io/) · `haonanli27@163.com`
 
 **Portfolio at a glance:** 10 selected projects · 4 internships · 1 published paper · 1 published patent application
 
@@ -21,7 +21,7 @@ Designing defensible analyses for questions about structure, uncertainty, study 
 
 #### [DNA Methylation Bayesian Structure Learning](https://github.com/haonan-li-source/dna-methylation-bayesian-structure-learning)
 
-Tests whether local dependence structures remain stable when a CpG window moves by one site. Across 121 ENCODE datasets, I scored all 25 three-node DAGs and compared 461,271 adjacent-window pairs; BDeu produced the highest agreement under both reported weighting schemes. Separately, I expanded a methylation-class birth–death model to eight ordered states and derived its stationary joint distribution under a position-exchangeability assumption. The derivation shows why class dynamics alone cannot identify a unique sparse or causal network.
+Tests whether local dependence structures remain stable when a CpG window moves by one site. Across 121 ENCODE datasets, I scored all 25 three-node DAGs and compared 461,271 adjacent-window pairs; BDeu led under both weighting schemes, reaching 89.35% agreement when weighted by the number of window pairs. Separately, I expanded a methylation-class birth–death model to eight ordered states and derived its stationary joint distribution under a position-exchangeability assumption. The derivation shows why class dynamics alone cannot identify a unique sparse or causal network.
 
 #### [Small-Sample A/B Testing System](https://github.com/haonan-li-source/small-sample-ab-testing-system)
 
@@ -51,14 +51,14 @@ A web-based AI platform that guides one rural entrepreneur through product intak
 
 #### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
-An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across e-bike, luggage, and high-value asset scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an Outstanding completion rating, and received an RMB 15,000 university entrepreneurship grant.
+An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across e-bike, luggage, and high-value asset scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an Outstanding completion rating, and received an RMB 15,000 university entrepreneurship grant. [Try the simulated prototype](https://haonan-li-source.github.io/lihaonan.github.io/demos/safetrace/)
 
 ## Selected Course Projects
 
-- **[Financial News Sentiment and the S&P 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — a team capstone comparing multiple sentiment methods under time-aware prediction and backtest evaluation; I led threshold, regime, and robustness analysis and contributed to the shared modeling, interpretation, and final integration.
-- **[U.S. Inflation and Macroeconomic Factors](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — a reproducible FRED time-series workflow using AR models, Newey-West inference, diagnostics, and robustness analysis.
-- **[Nonparametric Sleep and Lifestyle Analysis](https://github.com/haonan-li-source/nonparametric-sleep-health)** — a two-author project using rank-based tests, post-hoc comparisons, effect estimates, kernel density estimation, and nonparametric smoothing.
-- **[Tucson Yelp Sentiment Analysis](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — a two-author course project using VADER, TextBlob, temporal review patterns, and customer segmentation.
+- **[Financial News Sentiment and the S&P 500](https://github.com/haonan-li-source/sp500-news-sentiment)** — a team capstone in which I led threshold, regime, and robustness analysis. The best balanced accuracy for next-day direction was 51.4%, close to chance. [Explore the interactive dashboard](https://haonan-li-source.github.io/lihaonan.github.io/demos/sp500-sentiment/)
+- **[U.S. Inflation and Macroeconomic Factors](https://github.com/haonan-li-source/us-inflation-fred-analysis)** — a reproducible FRED time-series study that found persistent inflation and a stable positive association between WTI oil-price growth and CPI inflation after accounting for the other variables in the model.
+- **[Nonparametric Sleep and Lifestyle Analysis](https://github.com/haonan-li-source/nonparametric-sleep-health)** — a two-author project that found a strong negative association between sleep duration and stress in a sample of 374 records (Spearman ρ = −0.811).
+- **[Tucson Yelp Sentiment Analysis](https://github.com/haonan-li-source/tucson-yelp-sentiment-analysis)** — a two-author course project that analyzed 2,000 reviews and identified four anonymous profiles among reviewers who posted more than once.
 
 ## Selected Internship Experience
 
