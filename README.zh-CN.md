@@ -7,7 +7,7 @@
 - **亚利桑那大学：**数据科学理学学士，GPA **4.00/4.00**，**专业排名第一**
 - **首都经济贸易大学：**统计学理学学士，GPA **4.27/5.00**，**专业排名第二**
 
-[个人作品集](https://haonan-li-source.github.io/lihaonan.github.io/) · 邮箱：haonanli27&#64;163.com
+[个人作品集](https://haonan-li-source.github.io/lihaonan.github.io/) · 邮箱：<span>haonanli27</span><span>@163.com</span>
 
 **作品集概览：**10 项代表项目 · 4 段实习 · 1 篇已发表论文 · 1 项已公开专利申请
 

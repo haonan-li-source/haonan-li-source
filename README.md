@@ -7,7 +7,7 @@ Data Science undergraduate at the University of Arizona and Statistics undergrad
 - **University of Arizona:** B.S. in Data Science, GPA **4.00/4.00**, **ranked first in the major**
 - **Capital University of Economics and Business:** B.S. in Statistics, GPA **4.27/5.00**, **ranked second in the major**
 
-[Portfolio](https://haonan-li-source.github.io/lihaonan.github.io/) · Email: haonanli27&#64;163.com
+[Portfolio](https://haonan-li-source.github.io/lihaonan.github.io/) · Email: <span>haonanli27</span><span>@163.com</span>
 
 **Portfolio at a glance:** 10 selected projects · 4 internships · 1 published paper · 1 published patent application
 
