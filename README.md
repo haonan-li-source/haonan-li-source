@@ -51,7 +51,7 @@ A web-based AI platform that guides one rural entrepreneur through product intak
 
 #### [SafeTrace Asset Security Platform](https://github.com/haonan-li-source/safetrace-asset-security-platform)
 
-An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across e-bike, luggage, and high-value asset scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an Outstanding completion rating, and received an RMB 15,000 university entrepreneurship grant. [Try the simulated prototype](https://haonan-li-source.github.io/lihaonan.github.io/demos/safetrace/)
+An interactive decision-support prototype for route replay, geofencing, event logging, tiered risk explanations, and response planning across e-bike, luggage, and high-value asset scenarios. I led the technical work in a five-person team and contributed across product planning, scenario design, rule logic, validation, and final materials. SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an Outstanding completion rating, and received an RMB 15,000 university entrepreneurship grant.
 
 ## Selected Course Projects
 
